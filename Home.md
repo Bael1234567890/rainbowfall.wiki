@@ -4,8 +4,8 @@ Em RainbowFall, você controla essa criança em sua jornada de volta à superfí
 
 Você pode optar por acalmar ou subjugar os ChromaMonsters para poupá-los em vez de derrotá-los. Essas escolhas afetam o jogo, com o diálogo, personagens e história mudando com base nos resultados².
 
-RainbowTale enfatiza a moralidade de poupar e entender os ChromaMonsters que você encontra, pois suas ações determinam o final. Ao contrário dos RPGs tradicionais, é possível completar RainbowTale sem derrotar nenhum monstro¹.
+RainbowFall enfatiza a moralidade de poupar e entender os ChromaMonsters que você encontra, pois suas ações determinam o final. Ao contrário dos RPGs tradicionais, é possível completar RainbowTale sem derrotar nenhum monstro¹.
 
 O mundo subterrâneo é repleto de quebra-cabeças que você deve resolver para progredir. As batalhas também podem ser vistas como quebra-cabeças, pois podem exigir o conjunto certo de ações para resolver o conflito pacificamente¹.
 
-RainbowTale é uma história de esperança, amizade e a beleza que reside na diversidade. Cada escolha que você faz molda o mundo ao seu redor e determina o destino do Submundo do Arco-Íris. A jornada está em suas mãos. Você tem o que é preciso para trazer a luz de volta a este mundo colorido
+RainbowFall é uma história de esperança, amizade e a beleza que reside na diversidade. Cada escolha que você faz molda o mundo ao seu redor e determina o destino do Submundo do Arco-Íris. A jornada está em suas mãos. Você tem o que é preciso para trazer a luz de volta a este mundo colorido
